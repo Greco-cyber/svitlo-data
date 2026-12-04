@@ -1,0 +1,14 @@
+{
+  "name": "svitlo-data",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Власна копія графіка відключень ДТЕК (Київська обл.) для кухонного дашборда GRECO. Метод узято з outage-data-ua (MIT).",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "parse": "node scripts/parse_fact.js --region kyiv-region --in outputs/kyiv-region.html --out data/kyiv-region.json --pretty"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}
