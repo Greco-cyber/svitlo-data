@@ -2701,12 +2701,12 @@
     "text": "Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram"
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-29T04:22:32.238Z",
-    "attempt": 59588
+    "status": "error",
+    "ok": false,
+    "code": 404,
+    "message": "Input not found: outputs/kyiv-region.html",
+    "at": "2026-12-29T12:58:30.107Z",
+    "attempt": 59589
   },
   "meta": {
     "schemaVersion": "1.0.0",
