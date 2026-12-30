@@ -2705,8 +2705,8 @@
     "ok": false,
     "code": 404,
     "message": "Input not found: outputs/kyiv-region.html",
-    "at": "2026-12-30T01:42:45.920Z",
-    "attempt": 59591
+    "at": "2026-12-30T08:44:05.667Z",
+    "attempt": 59592
   },
   "meta": {
     "schemaVersion": "1.0.0",
